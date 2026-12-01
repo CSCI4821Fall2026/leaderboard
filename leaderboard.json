@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:10:18+00:00",
+  "updated": "2026-12-01T15:19:06+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -2057,7 +2057,7 @@
       "name": "benpullis",
       "points": 376.6667,
       "solved": 48,
-      "submissions": 86,
+      "submissions": 87,
       "tasks": {
         "narwhals-rolling-window-suite": {
           "reward": 1,
@@ -2409,7 +2409,7 @@
         },
         "mnamer-daemon-watch-lifecycle": {
           "reward": 0,
-          "attempts": 1
+          "attempts": 2
         }
       },
       "place": 1
