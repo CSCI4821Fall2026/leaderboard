@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:19:06+00:00",
+  "updated": "2026-12-01T15:32:00+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -1066,14 +1066,15 @@
       "desc": "Add grouped aggregation clauses, window frame builders, null-handling modifiers, and related SQL function helpers.",
       "tier": "easy",
       "max_points": 10,
-      "solvers": 2,
+      "solvers": 3,
       "available": true,
       "solved_by": [
         "umnfoxiny7",
-        "salee036-sys"
+        "salee036-sys",
+        "benpullis"
       ],
-      "points_each": 5.0,
-      "next_points": 3.3333
+      "points_each": 3.3333,
+      "next_points": 2.5
     },
     {
       "id": "langchain-request-coalescing",
@@ -2055,9 +2056,9 @@
   "entries": [
     {
       "name": "benpullis",
-      "points": 376.6667,
-      "solved": 48,
-      "submissions": 87,
+      "points": 380.0,
+      "solved": 49,
+      "submissions": 88,
       "tasks": {
         "narwhals-rolling-window-suite": {
           "reward": 1,
@@ -2410,13 +2411,19 @@
         "mnamer-daemon-watch-lifecycle": {
           "reward": 0,
           "attempts": 2
+        },
+        "kysely-window-grouping-helpers": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 3,
+          "points": 3.3333333333333335
         }
       },
       "place": 1
     },
     {
       "name": "umnfoxiny7",
-      "points": 303.3333,
+      "points": 301.6667,
       "solved": 35,
       "submissions": 53,
       "tasks": {
@@ -2500,7 +2507,7 @@
           "reward": 1,
           "attempts": 1,
           "rank": 1,
-          "points": 5.0
+          "points": 3.3333333333333335
         },
         "kombu-single-active-consumer-priority": {
           "reward": 1,
@@ -2655,7 +2662,7 @@
     },
     {
       "name": "salee036-sys",
-      "points": 210.0,
+      "points": 208.3333,
       "solved": 30,
       "submissions": 43,
       "tasks": {
@@ -2745,7 +2752,7 @@
           "reward": 1,
           "attempts": 1,
           "rank": 2,
-          "points": 5.0
+          "points": 3.3333333333333335
         },
         "go-genai-streamed-function-args": {
           "reward": 1,
