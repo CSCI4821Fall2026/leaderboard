@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:41:58+00:00",
+  "updated": "2026-12-01T23:49:26+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -2058,7 +2058,7 @@
       "name": "benpullis",
       "points": 380.0,
       "solved": 49,
-      "submissions": 89,
+      "submissions": 90,
       "tasks": {
         "narwhals-rolling-window-suite": {
           "reward": 1,
@@ -2420,7 +2420,7 @@
         },
         "kea-atomic-signal-selectors": {
           "reward": 0,
-          "attempts": 1
+          "attempts": 2
         }
       },
       "place": 1
