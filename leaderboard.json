@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T04:45:06+00:00",
+  "updated": "2026-12-01T04:58:39+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -623,13 +623,14 @@
       "desc": "Expose fully accumulated streamed function-call arguments across streaming, live sessions, and chat history.",
       "tier": "easy",
       "max_points": 10,
-      "solvers": 1,
+      "solvers": 2,
       "available": true,
       "solved_by": [
-        "salee036-sys"
+        "salee036-sys",
+        "benpullis"
       ],
-      "points_each": 10.0,
-      "next_points": 5.0
+      "points_each": 5.0,
+      "next_points": 3.3333
     },
     {
       "id": "go-git-worktree-merge-conflicts",
@@ -2054,9 +2055,9 @@
   "entries": [
     {
       "name": "benpullis",
-      "points": 371.6667,
-      "solved": 47,
-      "submissions": 84,
+      "points": 376.6667,
+      "solved": 48,
+      "submissions": 85,
       "tasks": {
         "narwhals-rolling-window-suite": {
           "reward": 1,
@@ -2399,6 +2400,12 @@
           "attempts": 1,
           "rank": 2,
           "points": 5.0
+        },
+        "go-genai-streamed-function-args": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 2,
+          "points": 5.0
         }
       },
       "place": 1
@@ -2644,7 +2651,7 @@
     },
     {
       "name": "salee036-sys",
-      "points": 215.0,
+      "points": 210.0,
       "solved": 30,
       "submissions": 43,
       "tasks": {
@@ -2740,7 +2747,7 @@
           "reward": 1,
           "attempts": 1,
           "rank": 1,
-          "points": 10.0
+          "points": 5.0
         },
         "task-task-graph-export": {
           "reward": 1,
