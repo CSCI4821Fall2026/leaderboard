@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:42:08+00:00",
+  "updated": "2026-12-04T12:30:51+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -2882,7 +2882,7 @@
       "name": "xingjianwang001",
       "points": 170.0,
       "solved": 15,
-      "submissions": 35,
+      "submissions": 36,
       "tasks": {
         "obsidian-linter-auto-table-of-contents": {
           "reward": 0,
@@ -3023,6 +3023,10 @@
           "points": 20.0
         },
         "abs-stepped-slices": {
+          "reward": 0,
+          "attempts": 1
+        },
+        "kgateway-consistent-hash-policy": {
           "reward": 0,
           "attempts": 1
         }
