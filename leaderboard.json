@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:19:16+00:00",
+  "updated": "2026-12-04T08:55:05+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -168,11 +168,13 @@
       "desc": "Add JSON Schema dependency keywords, local $defs/$ref resolution, and conditional schema handling.",
       "tier": "medium",
       "max_points": 20,
-      "solvers": 0,
+      "solvers": 1,
       "available": true,
-      "solved_by": [],
-      "points_each": 0.0,
-      "next_points": 20.0
+      "solved_by": [
+        "xingjianwang001"
+      ],
+      "points_each": 20.0,
+      "next_points": 10.0
     },
     {
       "id": "awilix-async-container-initialization",
@@ -2878,9 +2880,9 @@
     },
     {
       "name": "xingjianwang001",
-      "points": 150.0,
-      "solved": 14,
-      "submissions": 33,
+      "points": 170.0,
+      "solved": 15,
+      "submissions": 34,
       "tasks": {
         "obsidian-linter-auto-table-of-contents": {
           "reward": 0,
@@ -3013,6 +3015,12 @@
         "termenv-preserve-ansi-resets": {
           "reward": 0,
           "attempts": 1
+        },
+        "arktype-json-schema-refs-dependencies": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 20.0
         }
       },
       "place": 4
