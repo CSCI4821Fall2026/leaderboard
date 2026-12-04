@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:38:02+00:00",
+  "updated": "2026-12-04T23:39:23+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -1294,11 +1294,13 @@
       "desc": "Encrypt database dumps before upload and add keyed config, loading, and decryptable streaming support.",
       "tier": "medium",
       "max_points": 20,
-      "solvers": 0,
+      "solvers": 1,
       "available": true,
-      "solved_by": [],
-      "points_each": 0.0,
-      "next_points": 20.0
+      "solved_by": [
+        "xingjianwang001"
+      ],
+      "points_each": 20.0,
+      "next_points": 10.0
     },
     {
       "id": "opa-rego-rule-profiling",
@@ -2678,6 +2680,179 @@
       "place": 2
     },
     {
+      "name": "xingjianwang001",
+      "points": 220.0,
+      "solved": 18,
+      "submissions": 39,
+      "tasks": {
+        "obsidian-linter-auto-table-of-contents": {
+          "reward": 0,
+          "attempts": 3
+        },
+        "testem-bail-on-test-failure": {
+          "reward": 0,
+          "attempts": 2
+        },
+        "effect-sse-httpapi-streaming": {
+          "reward": 0,
+          "attempts": 2
+        },
+        "superjson-error-stack-serialization": {
+          "reward": 0,
+          "attempts": 3
+        },
+        "fastapi-implicit-head-options": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 5.0
+        },
+        "fastapi-deprecation-response-headers": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 3.3333333333333335
+        },
+        "cliffy-config-file-parsing": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 5.0
+        },
+        "prometheus-typed-label-sorting": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 10.0
+        },
+        "ts-pattern-match-each": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 3.3333333333333335
+        },
+        "quill-shared-toolbar-focus": {
+          "reward": 0,
+          "attempts": 1
+        },
+        "httpx-multipart-response-parsing": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 3.3333333333333335
+        },
+        "actionlint-action-pinning-lint": {
+          "reward": 0,
+          "attempts": 1
+        },
+        "narwhals-rolling-window-suite": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 2.5
+        },
+        "httpx-deterministic-cookie-store": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 2.5
+        },
+        "anko-typed-variable-bindings": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 5.0
+        },
+        "bandit-incremental-cache-control": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 10.0
+        },
+        "mashumaro-flattened-dataclass-fields": {
+          "reward": 0,
+          "attempts": 1
+        },
+        "vulture-persistent-analysis-cache": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 20.0
+        },
+        "optique-conditional-option-dependencies": {
+          "reward": 0,
+          "attempts": 1
+        },
+        "eicrud-keyset-pagination-cursor": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 20.0
+        },
+        "oxvg-structural-selector-preservation": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 40.0
+        },
+        "koota-pair-relation-tracking": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 20.0
+        },
+        "prometheus-transactional-reload-status": {
+          "reward": 0,
+          "attempts": 2
+        },
+        "gql-incremental-graphql-delivery": {
+          "reward": 0,
+          "attempts": 1
+        },
+        "bandit-structured-nosec-directives": {
+          "reward": 0,
+          "attempts": 1
+        },
+        "termenv-preserve-ansi-resets": {
+          "reward": 0,
+          "attempts": 1
+        },
+        "arktype-json-schema-refs-dependencies": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 20.0
+        },
+        "abs-stepped-slices": {
+          "reward": 0,
+          "attempts": 1
+        },
+        "kgateway-consistent-hash-policy": {
+          "reward": 0,
+          "attempts": 1
+        },
+        "koota-composite-trait-aspects": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 20.0
+        },
+        "geo-shapeindex-serialization": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 10.0
+        },
+        "onedump-dump-encryption-pipeline": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 20.0
+        }
+      },
+      "place": 3
+    },
+    {
       "name": "salee036-sys",
       "points": 208.3333,
       "solved": 30,
@@ -2878,173 +3053,6 @@
           "attempts": 1,
           "rank": 1,
           "points": 5.0
-        }
-      },
-      "place": 3
-    },
-    {
-      "name": "xingjianwang001",
-      "points": 200.0,
-      "solved": 17,
-      "submissions": 38,
-      "tasks": {
-        "obsidian-linter-auto-table-of-contents": {
-          "reward": 0,
-          "attempts": 3
-        },
-        "testem-bail-on-test-failure": {
-          "reward": 0,
-          "attempts": 2
-        },
-        "effect-sse-httpapi-streaming": {
-          "reward": 0,
-          "attempts": 2
-        },
-        "superjson-error-stack-serialization": {
-          "reward": 0,
-          "attempts": 3
-        },
-        "fastapi-implicit-head-options": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 5.0
-        },
-        "fastapi-deprecation-response-headers": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 3.3333333333333335
-        },
-        "cliffy-config-file-parsing": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 5.0
-        },
-        "prometheus-typed-label-sorting": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 10.0
-        },
-        "ts-pattern-match-each": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 3.3333333333333335
-        },
-        "quill-shared-toolbar-focus": {
-          "reward": 0,
-          "attempts": 1
-        },
-        "httpx-multipart-response-parsing": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 3.3333333333333335
-        },
-        "actionlint-action-pinning-lint": {
-          "reward": 0,
-          "attempts": 1
-        },
-        "narwhals-rolling-window-suite": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 2.5
-        },
-        "httpx-deterministic-cookie-store": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 2.5
-        },
-        "anko-typed-variable-bindings": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 5.0
-        },
-        "bandit-incremental-cache-control": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 10.0
-        },
-        "mashumaro-flattened-dataclass-fields": {
-          "reward": 0,
-          "attempts": 1
-        },
-        "vulture-persistent-analysis-cache": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 20.0
-        },
-        "optique-conditional-option-dependencies": {
-          "reward": 0,
-          "attempts": 1
-        },
-        "eicrud-keyset-pagination-cursor": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 20.0
-        },
-        "oxvg-structural-selector-preservation": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 40.0
-        },
-        "koota-pair-relation-tracking": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 20.0
-        },
-        "prometheus-transactional-reload-status": {
-          "reward": 0,
-          "attempts": 2
-        },
-        "gql-incremental-graphql-delivery": {
-          "reward": 0,
-          "attempts": 1
-        },
-        "bandit-structured-nosec-directives": {
-          "reward": 0,
-          "attempts": 1
-        },
-        "termenv-preserve-ansi-resets": {
-          "reward": 0,
-          "attempts": 1
-        },
-        "arktype-json-schema-refs-dependencies": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 20.0
-        },
-        "abs-stepped-slices": {
-          "reward": 0,
-          "attempts": 1
-        },
-        "kgateway-consistent-hash-policy": {
-          "reward": 0,
-          "attempts": 1
-        },
-        "koota-composite-trait-aspects": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 20.0
-        },
-        "geo-shapeindex-serialization": {
-          "reward": 1,
-          "attempts": 1,
-          "rank": 1,
-          "points": 10.0
         }
       },
       "place": 4
