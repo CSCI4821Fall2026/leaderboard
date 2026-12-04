@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:38:42+00:00",
+  "updated": "2026-12-04T23:38:02+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -590,11 +590,13 @@
       "desc": "Add stable ShapeIndex Encode/Decode support so indices round-trip without rebuilding.",
       "tier": "easy",
       "max_points": 10,
-      "solvers": 0,
+      "solvers": 1,
       "available": true,
-      "solved_by": [],
-      "points_each": 0.0,
-      "next_points": 10.0
+      "solved_by": [
+        "xingjianwang001"
+      ],
+      "points_each": 10.0,
+      "next_points": 5.0
     },
     {
       "id": "go-critic-doc-link-checker",
@@ -2882,9 +2884,9 @@
     },
     {
       "name": "xingjianwang001",
-      "points": 190.0,
-      "solved": 16,
-      "submissions": 37,
+      "points": 200.0,
+      "solved": 17,
+      "submissions": 38,
       "tasks": {
         "obsidian-linter-auto-table-of-contents": {
           "reward": 0,
@@ -3037,6 +3039,12 @@
           "attempts": 1,
           "rank": 1,
           "points": 20.0
+        },
+        "geo-shapeindex-serialization": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 10.0
         }
       },
       "place": 4
