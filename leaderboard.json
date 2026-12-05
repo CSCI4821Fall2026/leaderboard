@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:42:24+00:00",
+  "updated": "2026-12-05T11:10:19+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -387,13 +387,14 @@
       "desc": "Extend rrule and rruleset to serialize, parse, and compare RFC 5545 timezone-aware recurrence data.",
       "tier": "medium",
       "max_points": 20,
-      "solvers": 1,
+      "solvers": 2,
       "available": true,
       "solved_by": [
-        "salee036-sys"
+        "salee036-sys",
+        "xingjianwang001"
       ],
-      "points_each": 20.0,
-      "next_points": 10.0
+      "points_each": 10.0,
+      "next_points": 6.6667
     },
     {
       "id": "drizzle-orm-window-function-builders",
@@ -2687,9 +2688,9 @@
     },
     {
       "name": "xingjianwang001",
-      "points": 265.0,
-      "solved": 22,
-      "submissions": 45,
+      "points": 275.0,
+      "solved": 23,
+      "submissions": 46,
       "tasks": {
         "obsidian-linter-auto-table-of-contents": {
           "reward": 0,
@@ -2886,13 +2887,19 @@
         "igel-persist-feature-schema": {
           "reward": 0,
           "attempts": 1
+        },
+        "dateutil-rfc5545-timezone-interop": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 2,
+          "points": 10.0
         }
       },
       "place": 3
     },
     {
       "name": "salee036-sys",
-      "points": 208.3333,
+      "points": 198.3333,
       "solved": 30,
       "submissions": 43,
       "tasks": {
@@ -2952,7 +2959,7 @@
           "reward": 1,
           "attempts": 1,
           "rank": 1,
-          "points": 20.0
+          "points": 10.0
         },
         "cattrs-partial-structuring-recovery": {
           "reward": 1,
