@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:30:25+00:00",
+  "updated": "2026-12-05T01:11:01+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -699,13 +699,14 @@
       "desc": "Ensure interrupted request and response body reads, formData parsing, and discarded timers abort cleanly during shutdown.",
       "tier": "easy",
       "max_points": 10,
-      "solvers": 1,
+      "solvers": 2,
       "available": true,
       "solved_by": [
-        "umnfoxiny7"
+        "umnfoxiny7",
+        "xingjianwang001"
       ],
-      "points_each": 10.0,
-      "next_points": 5.0
+      "points_each": 5.0,
+      "next_points": 3.3333
     },
     {
       "id": "happy-dom-deterministic-intersectionobserver",
@@ -2442,7 +2443,7 @@
     },
     {
       "name": "umnfoxiny7",
-      "points": 301.6667,
+      "points": 296.6667,
       "solved": 35,
       "submissions": 53,
       "tasks": {
@@ -2634,7 +2635,7 @@
           "reward": 1,
           "attempts": 1,
           "rank": 1,
-          "points": 10.0
+          "points": 5.0
         },
         "testem-per-launcher-reports": {
           "reward": 1,
@@ -2681,9 +2682,9 @@
     },
     {
       "name": "xingjianwang001",
-      "points": 220.0,
-      "solved": 18,
-      "submissions": 40,
+      "points": 225.0,
+      "solved": 19,
+      "submissions": 41,
       "tasks": {
         "obsidian-linter-auto-table-of-contents": {
           "reward": 0,
@@ -2852,6 +2853,12 @@
         "scc-bounded-memory-spilling": {
           "reward": 0,
           "attempts": 1
+        },
+        "happy-dom-abort-pending-body-reads": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 2,
+          "points": 5.0
         }
       },
       "place": 3
