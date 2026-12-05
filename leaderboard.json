@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:11:01+00:00",
+  "updated": "2026-12-05T01:18:42+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -351,11 +351,13 @@
       "desc": "Add lexer methods to expand CSS shorthands into longhands and compress longhands back into shorthand values.",
       "tier": "medium",
       "max_points": 20,
-      "solvers": 0,
+      "solvers": 1,
       "available": true,
-      "solved_by": [],
-      "points_each": 0.0,
-      "next_points": 20.0
+      "solved_by": [
+        "xingjianwang001"
+      ],
+      "points_each": 20.0,
+      "next_points": 10.0
     },
     {
       "id": "dasel-html-document-format",
@@ -2682,9 +2684,9 @@
     },
     {
       "name": "xingjianwang001",
-      "points": 225.0,
-      "solved": 19,
-      "submissions": 41,
+      "points": 245.0,
+      "solved": 20,
+      "submissions": 42,
       "tasks": {
         "obsidian-linter-auto-table-of-contents": {
           "reward": 0,
@@ -2859,6 +2861,12 @@
           "attempts": 1,
           "rank": 2,
           "points": 5.0
+        },
+        "csstree-shorthand-expansion-compression": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 20.0
         }
       },
       "place": 3
