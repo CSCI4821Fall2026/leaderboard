@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:18:42+00:00",
+  "updated": "2026-12-05T05:34:20+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -1404,11 +1404,13 @@
       "desc": "Add batch durability callbacks, durability wait methods, notifications, and metrics for sync write commits.",
       "tier": "easy",
       "max_points": 10,
-      "solvers": 0,
+      "solvers": 1,
       "available": true,
-      "solved_by": [],
-      "points_each": 0.0,
-      "next_points": 10.0
+      "solved_by": [
+        "xingjianwang001"
+      ],
+      "points_each": 10.0,
+      "next_points": 5.0
     },
     {
       "id": "pest-character-class-coalescing",
@@ -2684,9 +2686,9 @@
     },
     {
       "name": "xingjianwang001",
-      "points": 245.0,
-      "solved": 20,
-      "submissions": 42,
+      "points": 255.0,
+      "solved": 21,
+      "submissions": 43,
       "tasks": {
         "obsidian-linter-auto-table-of-contents": {
           "reward": 0,
@@ -2867,6 +2869,12 @@
           "attempts": 1,
           "rank": 1,
           "points": 20.0
+        },
+        "pebble-durability-wait-apis": {
+          "reward": 1,
+          "attempts": 1,
+          "rank": 1,
+          "points": 10.0
         }
       },
       "place": 3
