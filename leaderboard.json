@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:39:23+00:00",
+  "updated": "2026-12-05T00:30:25+00:00",
   "max_per_task": 3,
   "max_solvers": 10,
   "tier_points": {
@@ -2683,7 +2683,7 @@
       "name": "xingjianwang001",
       "points": 220.0,
       "solved": 18,
-      "submissions": 39,
+      "submissions": 40,
       "tasks": {
         "obsidian-linter-auto-table-of-contents": {
           "reward": 0,
@@ -2848,6 +2848,10 @@
           "attempts": 1,
           "rank": 1,
           "points": 20.0
+        },
+        "scc-bounded-memory-spilling": {
+          "reward": 0,
+          "attempts": 1
         }
       },
       "place": 3
